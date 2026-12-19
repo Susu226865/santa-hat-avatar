@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520">
+  <defs>
+    <linearGradient id="antlerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A86E42" />
+      <stop offset="55%" stop-color="#84502C" />
+      <stop offset="100%" stop-color="#5E351A" />
+    </linearGradient>
+    <linearGradient id="redCap" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#E8433A" />
+      <stop offset="55%" stop-color="#C82822" />
+      <stop offset="100%" stop-color="#961A16" />
+    </linearGradient>
+    <linearGradient id="furGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#F7F1E8" />
+      <stop offset="100%" stop-color="#E3D7C7" />
+    </linearGradient>
+    <radialGradient id="pomGrad" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="68%" stop-color="#F6F0E6" />
+      <stop offset="100%" stop-color="#DED2C2" />
+    </radialGradient>
+  </defs>
+
+  <!-- Left Reindeer Antler -->
+  <path
+    d="M 164 252 C 122 214, 92 160, 88 86 C 87 68, 108 64, 114 82 C 120 106, 126 126, 138 142 C 138 112, 148 84, 162 66 C 172 54, 189 66, 182 82 C 171 108, 166 138, 174 176 C 186 154, 200 138, 214 132 C 226 128, 232 145, 220 156 C 204 172, 194 198, 194 236 Z"
+    fill="url(#antlerGrad)"
+    stroke="#4E2A14"
+    stroke-width="7"
+    stroke-linejoin="round"
+  />
+  <!-- Right Reindeer Antler -->
+  <path
+    d="M 382 238 C 414 198, 434 146, 444 74 C 446 56, 468 58, 468 76 C 468 102, 464 126, 456 146 C 474 124, 492 106, 512 96 C 526 90, 536 108, 522 120 C 498 142, 476 168, 456 206 C 476 196, 496 194, 510 198 C 522 202, 518 220, 502 222 C 474 226, 444 244, 412 268 Z"
+    fill="url(#antlerGrad)"
+    stroke="#4E2A14"
+    stroke-width="7"
+    stroke-linejoin="round"
+  />
+
+  <!-- Cute Reindeer Ears -->
+  <path d="M 122 292 C 74 274, 52 248, 66 226 C 82 204, 124 224, 152 266 Z" fill="#9A6238" stroke="#4E2A14" stroke-width="6" stroke-linejoin="round" />
+  <path d="M 116 278 C 88 266, 76 250, 84 238 C 94 228, 118 240, 134 264 Z" fill="#F2C7B2" />
+  <path d="M 418 286 C 464 266, 486 240, 472 218 C 456 196, 414 218, 388 262 Z" fill="#9A6238" stroke="#4E2A14" stroke-width="6" stroke-linejoin="round" />
+  <path d="M 424 272 C 452 258, 462 242, 454 230 C 444 220, 420 234, 404 258 Z" fill="#F2C7B2" />
+
+  <!-- Plush Red Santa Hat Cone -->
+  <path
+    d="M 102 384 C 118 232, 188 112, 314 102 C 414 94, 500 156, 542 276 C 516 294, 484 300, 458 286 C 436 228, 404 202, 376 222 C 396 272, 418 326, 430 384 Z"
+    fill="url(#redCap)"
+    stroke="#6E1614"
+    stroke-width="7"
+    stroke-linejoin="round"
+  />
+  <!-- Soft fabric highlight -->
+  <path
+    d="M 156 322 C 178 228, 232 152, 306 134"
+    fill="none"
+    stroke="#FF857A"
+    stroke-width="14"
+    stroke-linecap="round"
+    opacity="0.45"
+  />
+
+  <!-- Drooping Pom-Pom -->
+  <circle cx="542" cy="306" r="52" fill="url(#pomGrad)" stroke="#D4C7B7" stroke-width="5" />
+
+  <!-- Fluffy Fur Brim -->
+  <path
+    d="M 68 394 C 62 358, 92 338, 130 344 C 164 328, 210 328, 242 342 C 276 326, 322 328, 354 344 C 388 332, 434 342, 454 368 C 474 392, 468 434, 440 452 C 410 470, 362 468, 326 456 C 288 470, 238 470, 202 456 C 164 470, 118 468, 90 450 C 68 438, 64 416, 68 394 Z"
+    fill="url(#furGrad)"
+    stroke="#D4C7B7"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+
+  <!-- Festive Holly Berry Pin -->
+  <path d="M 116 362 C 102 338, 122 318, 146 334 C 154 316, 180 322, 174 348 C 154 358, 134 364, 116 362 Z" fill="#2A7B4F" stroke="#184C30" stroke-width="4" />
+  <circle cx="136" cy="356" r="10" fill="#D92E28" stroke="#7A1310" stroke-width="3" />
+  <circle cx="154" cy="362" r="9" fill="#E8423A" stroke="#7A1310" stroke-width="3" />
+</svg>
